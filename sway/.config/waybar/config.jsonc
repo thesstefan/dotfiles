@@ -17,7 +17,6 @@
     "bluetooth",
     "network#wifi",
     "network#caldigit-ts4",
-    "custom/tailscale",
     "power-profiles-daemon",
     "battery",
     "tray",
@@ -190,18 +189,5 @@
     },
     "exec-if": "which waybar-module-pacman-updates",
     "exec": "waybar-module-pacman-updates --no-zero-output --interval-seconds 5 --network-interval-seconds 300",
-  },
-  "custom/tailscale": {
-    "exec": "bash ~/.config/waybar/custom_modules/tailscale/tailscale.sh --status",
-    "on-click": "exec ~/.config/waybar/custom_modules/tailscale/tailscale.sh --toggle",
-    "exec-on-event": true,
-    "format": "Tailscale {icon} ",
-    "format-icons": {
-      "connected": "",
-      "stopped": "",
-    },
-    "tooltip": true,
-    "return-type": "json",
-    "interval": 3,
   },
 }

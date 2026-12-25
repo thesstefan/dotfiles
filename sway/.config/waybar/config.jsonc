@@ -118,7 +118,7 @@
   "wireplumber": {
     "scroll-step": 5,
     "format": "{volume}% {icon} ",
-    "format-bluetooth": "{volume} {icon}%  ",
+    "format-bluetooth": "{volume}% {icon}  ",
     "format-bluetooth-muted": " {icon}",
     "format-muted": "",
     "format-icons": {
